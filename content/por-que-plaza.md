@@ -15,6 +15,6 @@ Ya hay muchas distros pensadas para quien deja Windows, y varias son muy buenas.
 
 ## Qué viene
 
-Esta bitácora se publica los miércoles. Cada entrada cuenta qué cambió, qué se decidió y qué falta. Lo primero es armar el laboratorio: Debian 13 con Plasma, en una PC con dual boot.
+Lo primero es armar el laboratorio: Debian 13 con Plasma, en una ThinkPad dedicada solo a Linux.
 
 Plaza recién empieza. Si querés seguirlo, este es el lugar.

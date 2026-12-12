@@ -34,3 +34,6 @@ PAGE_URL = "{slug}/"
 PAGE_SAVE_AS = "{slug}/index.html"
 
 RELATIVE_URLS = True
+
+# Plantillas propias que extienden el tema por defecto (botón "Copiar" en el código)
+THEME_TEMPLATES_OVERRIDES = ["overrides"]

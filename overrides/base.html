@@ -1,0 +1,49 @@
+{% extends "!theme/base.html" %}
+
+{% block extra_head %}
+{{ super() }}
+<style>
+  pre { position: relative; padding-top: 2.2em; }
+  .copiar {
+    position: absolute; top: .4em; right: .4em;
+    font: 600 .8em/1 sans-serif; padding: .45em .8em;
+    border: 1px solid #c74350; border-radius: 6px;
+    background: #fff; color: #c74350; cursor: pointer;
+  }
+  .copiar:hover { background: #c74350; color: #fff; }
+  .copiar.ok { background: #2e7d32; border-color: #2e7d32; color: #fff; }
+</style>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll("pre").forEach(function (pre) {
+      var boton = document.createElement("button");
+      boton.className = "copiar";
+      boton.type = "button";
+      boton.textContent = "Copiar";
+      boton.addEventListener("click", function () {
+        var codigo = pre.querySelector("code") || pre;
+        var texto = codigo.innerText.replace(/\n$/, "");
+        function listo() {
+          boton.textContent = "¡Copiado!";
+          boton.classList.add("ok");
+          setTimeout(function () {
+            boton.textContent = "Copiar";
+            boton.classList.remove("ok");
+          }, 1600);
+        }
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(texto).then(listo);
+        } else {
+          var area = document.createElement("textarea");
+          area.value = texto;
+          document.body.appendChild(area);
+          area.select();
+          try { document.execCommand("copy"); listo(); } catch (e) {}
+          document.body.removeChild(area);
+        }
+      });
+      pre.appendChild(boton);
+    });
+  });
+</script>
+{% endblock extra_head %}

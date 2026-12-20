@@ -1,8 +1,8 @@
 Title: Plaza Linux: la idea
-Date: 2026-12-16 21:00
+Date: 2026-12-20 09:00
 Slug: la-idea
 Category: Bitácora
-Status: draft
+Status: published
 Summary: Qué es Plaza, para quién es y cómo se construye: un Linux clásico, upstream y con un copiloto que trabaja en tu computadora.
 
 Linux ya está listo para la gente. Hace años que lo está. Arranca rápido, es seguro, no te llena de publicidad y no te obliga a cambiar de computadora cada tres años. Y sin embargo, la mayoría de quienes lo prueban vuelven a Windows.

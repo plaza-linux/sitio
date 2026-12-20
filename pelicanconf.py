@@ -37,3 +37,12 @@ RELATIVE_URLS = True
 
 # Plantillas propias que extienden el tema por defecto (botón "Copiar" en el código)
 THEME_TEMPLATES_OVERRIDES = ["overrides"]
+
+# Logo y favicon, servidos desde la raíz del sitio
+STATIC_PATHS = ["extra"]
+EXTRA_PATH_METADATA = {
+    "extra/favicon.ico": {"path": "favicon.ico"},
+    "extra/plaza-logo.svg": {"path": "plaza-logo.svg"},
+    "extra/apple-touch-icon.png": {"path": "apple-touch-icon.png"},
+    "extra/plaza-logo-512.png": {"path": "plaza-logo-512.png"},
+}

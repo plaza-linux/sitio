@@ -45,4 +45,6 @@ EXTRA_PATH_METADATA = {
     "extra/plaza-logo.svg": {"path": "plaza-logo.svg"},
     "extra/apple-touch-icon.png": {"path": "apple-touch-icon.png"},
     "extra/plaza-logo-512.png": {"path": "plaza-logo-512.png"},
+    "extra/webfinger.json": {"path": ".well-known/webfinger"},
+    "extra/_headers": {"path": "_headers"},
 }
